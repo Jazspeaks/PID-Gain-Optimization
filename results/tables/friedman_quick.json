@@ -1,0 +1,36 @@
+{
+  "second_order_critically_damped": {
+    "statistic": NaN,
+    "p_value": NaN,
+    "n_seeds": 2,
+    "algorithms": [
+      "random_search",
+      "grid_search",
+      "genetic_algorithm",
+      "particle_swarm",
+      "differential_evolution",
+      "bayesian_optimization",
+      "optuna_tpe",
+      "random_forest",
+      "neural_network"
+    ],
+    "note": "insufficient data"
+  },
+  "second_order_underdamped": {
+    "statistic": NaN,
+    "p_value": NaN,
+    "n_seeds": 2,
+    "algorithms": [
+      "random_search",
+      "grid_search",
+      "genetic_algorithm",
+      "particle_swarm",
+      "differential_evolution",
+      "bayesian_optimization",
+      "optuna_tpe",
+      "random_forest",
+      "neural_network"
+    ],
+    "note": "insufficient data"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "dc_motor": {
+    "statistic": 55.09333333333336,
+    "p_value": 4.234310475490123e-09,
+    "n_seeds": 10,
+    "algorithms": [
+      "random_search",
+      "grid_search",
+      "genetic_algorithm",
+      "particle_swarm",
+      "differential_evolution",
+      "bayesian_optimization",
+      "optuna_tpe",
+      "random_forest",
+      "neural_network"
+    ],
+    "note": "significant"
+  },
+  "fopdt": {
+    "statistic": 50.35413153457003,
+    "p_value": 3.4937861978698955e-08,
+    "n_seeds": 10,
+    "algorithms": [
+      "random_search",
+      "grid_search",
+      "genetic_algorithm",
+      "particle_swarm",
+      "differential_evolution",
+      "bayesian_optimization",
+      "optuna_tpe",
+      "random_forest",
+      "neural_network"
+    ],
+    "note": "significant"
+  },
+  "second_order_critically_damped": {
+    "statistic": 54.369256474519645,
+    "p_value": 5.853657985033041e-09,
+    "n_seeds": 10,
+    "algorithms": [
+      "random_search",
+      "grid_search",
+      "genetic_algorithm",
+      "particle_swarm",
+      "differential_evolution",
+      "bayesian_optimization",
+      "optuna_tpe",
+      "random_forest",
+      "neural_network"
+    ],
+    "note": "significant"
+  },
+  "second_order_underdamped": {
+    "statistic": 37.28881469115194,
+    "p_value": 1.0183079476585246e-05,
+    "n_seeds": 10,
+    "algorithms": [
+      "random_search",
+      "grid_search",
+      "genetic_algorithm",
+      "particle_swarm",
+      "differential_evolution",
+      "bayesian_optimization",
+      "optuna_tpe",
+      "random_forest",
+      "neural_network"
+    ],
+    "note": "significant"
+  },
+  "third_order": {
+    "statistic": 48.660550458715605,
+    "p_value": 7.384876993067389e-08,
+    "n_seeds": 10,
+    "algorithms": [
+      "random_search",
+      "grid_search",
+      "genetic_algorithm",
+      "particle_swarm",
+      "differential_evolution",
+      "bayesian_optimization",
+      "optuna_tpe",
+      "random_forest",
+      "neural_network"
+    ],
+    "note": "significant"
+  }
+}

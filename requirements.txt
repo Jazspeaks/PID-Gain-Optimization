@@ -1,0 +1,20 @@
+# Core scientific stack
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+joblib>=1.3
+PyYAML>=6.0
+pyarrow>=14.0          # optional Parquet export
+
+# Control systems
+control>=0.10.0        # python-control
+
+# Optimization / ML
+optuna>=3.5            # TPE
+torch>=2.2             # neural-network surrogate (CPU build sufficient)
+
+# Testing
+pytest>=8.0

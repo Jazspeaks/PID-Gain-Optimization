@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pid-gain-optimization"
+version = "1.0.0"
+description = "Machine Learning-Based Optimization of PID Controller Gains: A Comparative Study of Intelligent Optimization Algorithms"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy", "scipy", "pandas", "matplotlib", "seaborn",
+    "scikit-learn", "joblib", "PyYAML", "pyarrow",
+    "control", "optuna", "torch", "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

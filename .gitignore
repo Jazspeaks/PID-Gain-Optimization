@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Large generated artifacts (kept: CSV result tables, figures)
+results/models/*.pt
+results/models/*.joblib
+
+# Large per-evaluation datasets for the full benchmark (regenerable via
+# `python main.py --mode benchmark`); the small quick-mode dataset is kept.
+data/dataset_benchmark.csv
+data/dataset_benchmark.parquet
